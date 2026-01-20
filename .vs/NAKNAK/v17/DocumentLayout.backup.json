@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kyuu88\\source\\repos\\NAKNAK\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E31FB8B3-DB38-4467-BED9-B513AA1C1193}|NAKNAK\\NAKNAK.csproj|c:\\users\\kyuu88\\source\\repos\\naknak\\naknak\\signup.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E31FB8B3-DB38-4467-BED9-B513AA1C1193}|NAKNAK\\NAKNAK.csproj|solutionrelative:naknak\\signup.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Signup.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\kyuu88\\source\\repos\\NAKNAK\\NAKNAK\\Signup.aspx.cs",
+              "RelativeDocumentMoniker": "NAKNAK\\Signup.aspx.cs",
+              "ToolTip": "C:\\Users\\kyuu88\\source\\repos\\NAKNAK\\NAKNAK\\Signup.aspx.cs",
+              "RelativeToolTip": "NAKNAK\\Signup.aspx.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-30T21:34:37.055Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
